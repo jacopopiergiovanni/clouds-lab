@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-2ja7yonsna-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/project-d0c10099-a674-4ab9-b4b-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-6ce234",
+    "chat_replies": 3,
+    "instance": "2d232760",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " call, thou talking a strexter.\n\nMENENIUS:\nI was these besice and friars without",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "1874643b",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
